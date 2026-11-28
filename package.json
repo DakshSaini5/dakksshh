@@ -1,0 +1,30 @@
+{
+  "name": "daksh-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3100",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3100",
+    "typecheck": "tsc --noEmit",
+    "resume": "node scripts/make-resume.mjs"
+  },
+  "dependencies": {
+    "geist": "^1.5.1",
+    "lucide-react": "^1.60.0",
+    "motion": "^14.4.0",
+    "next": "^16.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "pdf-lib": "^1.17.1",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5.9.0",
+    "wrangler": "^4.151.0"
+  }
+}

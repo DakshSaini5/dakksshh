@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+dist
+.vercel
+.wrangler
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+tsconfig.tsbuildinfo
